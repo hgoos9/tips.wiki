@@ -1,3 +1,4 @@
+# ssh reverse tunneling 으로 외부 에서 내부 http 서버 접속
 
 `|public-server(1.2.3.4:3000)| <-- |private-server1(reverse-tunneling : 192.168.0.1)| |private-server2(https-server : 192.168.0.2)|`
 
