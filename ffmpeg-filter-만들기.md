@@ -4,4 +4,3 @@
 
 https://devocean.sk.com/blog/techBoardDetail.do?page=&boardType=undefined&query=&ID=164897&searchData=&subIndex=
 
-https://devocean.sk.com/blog/techBoardDetail.do?page=&boardType=undefined&query=&ID=164883&searchData=&subIndex=
