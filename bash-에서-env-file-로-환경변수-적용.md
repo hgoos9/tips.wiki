@@ -2,7 +2,7 @@
 
 https://stackoverflow.com/questions/19331497/set-environment-variables-from-file-of-key-value-pairs
 
-* /tmp/tmp.env 파일
+* /tmp/kokoon.env 파일
 ```
 STAGE=PROD
 APP=SR_PREVIEW
@@ -10,9 +10,32 @@ APP=SR_PREVIEW
 
 
 ```
-env $(cat /tmp/tmp.env | xargs) node
+goos2@bm100 ~ $ env -S $(cat /tmp/kokoon.env) node
+Welcome to Node.js v18.16.1.
+Type ".help" for more information.
+>
+>
+> process.env.APP
+'SR_PREVIEW'
+>
+> process.env.STAGE
+'PROD'
+>
+>
+>
 ```
 
 ```
-env -S "$(cat /tmp/tmp.env)" node
+goos2@bm100 ~ $ env $(cat /tmp/kokoon.env | xargs) node
+Welcome to Node.js v18.16.1.
+Type ".help" for more information.
+>
+>
+> process.env.APP
+'SR_PREVIEW'
+>
+> process.env.STAGE
+'PROD'
+>
+>
 ```
