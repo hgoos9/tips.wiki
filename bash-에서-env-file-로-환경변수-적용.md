@@ -39,3 +39,19 @@ Type ".help" for more information.
 >
 >
 ```
+
+```
+goos2@bm100 ~/project/kokoon-v3-api/lib (develop)$ env $(cat /tmp/kokoon.env|xargs) NODE_ENV=dev node
+Welcome to Node.js v18.16.1.
+Type ".help" for more information.
+>
+> process.env.STAGE
+'PROD'
+>
+> process.env.APP
+'SR_PREVIEW'
+>
+> process.env.NODE_ENV
+'dev'
+>
+```
