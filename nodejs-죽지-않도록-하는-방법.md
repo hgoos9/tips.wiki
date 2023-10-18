@@ -21,7 +21,7 @@ setTimeout(() => {
 
 // Intentionally cause an exception, but don't catch it.
 nonexistentFunc();
-console.log('This will not run.');COPY
+console.log('This will not run.');
 
 
 ```
