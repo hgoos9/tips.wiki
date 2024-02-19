@@ -3,6 +3,8 @@
 
 ## git diff summary
 
+* git diff --stat ${rev}
+
 ```
 goos2@bm100 ~/project/kokoon-v3-api/api (develop)$ git diff --stat 16bb72872a251c184a6cb3961a799d456cd1bdf9
  api/app.js                        |   2 ++
@@ -18,6 +20,8 @@ goos2@bm100 ~/project/kokoon-v3-api/api (develop)$
 ```
 
 ## 특정 파일의 버전별 수정 내역(history) 모두 보기.
+
+* git log -p ${file}
 
 ```
 git log -p api/app.js
