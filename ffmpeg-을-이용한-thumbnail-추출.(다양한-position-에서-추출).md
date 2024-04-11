@@ -4,7 +4,9 @@
 [Create a thumbnail image every X seconds of the video     – FFmpeg 
 ](https://trac.ffmpeg.org/wiki/Create%20a%20thumbnail%20image%20every%20X%20seconds%20of%20the%20video)
 
+https://superuser.com/questions/1739297/ffmpeg-and-creating-a-single-image-made-up-of-a-grid-of-thumbnails-from-a-video
 
+https://stackoverflow.com/questions/49259648/how-to-generate-tile-with-video-thumbnails-with-right-timecode
 
 
 ## -ss 및 -frames 으로 thumbnail파일 생성후 tile filter 이용
