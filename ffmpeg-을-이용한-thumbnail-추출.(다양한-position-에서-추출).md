@@ -8,6 +8,8 @@ https://superuser.com/questions/1739297/ffmpeg-and-creating-a-single-image-made-
 
 https://stackoverflow.com/questions/49259648/how-to-generate-tile-with-video-thumbnails-with-right-timecode
 
+https://superuser.com/questions/625189/combine-multiple-images-to-form-a-strip-of-images-ffmpeg
+
 
 ## -ss 및 -frames 으로 thumbnail파일 생성후 tile filter 이용
 * 특정 시간을 지정하여 thumbnail 추출.
