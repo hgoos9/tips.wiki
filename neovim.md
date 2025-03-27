@@ -44,6 +44,9 @@ https://github.com/neoclide/coc.nvim/wiki/Language-servers
 
 ```
 
+#### coc 설정
+
+* https://github.com/neoclide/coc.nvim/wiki/Completion-with-sources
 
 # init.vim
 
