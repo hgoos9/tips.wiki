@@ -63,7 +63,7 @@ call plug#end()
 
 set nu
 
-"--- set paste not supported -----
+"--- if 'set paste' is set, coc is disabled. do not use 'set paste'. -----
 "set paste
 
 
