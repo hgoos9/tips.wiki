@@ -161,4 +161,4 @@ nmap <silent> ]g <Plug>(coc-diagnostic-next)
 
 ```
 
-[init.txt](https://github.com/user-attachments/files/19536718/init.txt)
+[init.vim.txt](https://github.com/user-attachments/files/19536731/init.vim.txt)
