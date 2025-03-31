@@ -19,6 +19,26 @@ sh -c 'curl -fLo "${XDG_DATA_HOME:-$HOME/.local/share}"/nvim/site/autoload/plug.
        https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim'
 ```
 
+## lualine plugin 설치 
+
+* https://github.com/nvim-lualine/lualine.nvim
+
+### lualine icon이 깨지지 않기 위해 nerd-fonts를 설치.
+
+* https://github.com/ryanoasis/nerd-fonts/releases
+
+* ubuntumono nerd font 설치
+[UbuntuMono.tar.xz](https://github.com/ryanoasis/nerd-fonts/releases/download/v3.3.0/UbuntuMono.tar.xz)
+
+### lualine 에서 searchcount 보여주기
+
+* https://github.com/nvim-lualine/lualine.nvim?tab=readme-ov-file#searchcount-component-options
+
+```
+lualine_a = {'mode', { 'searchcount', maxcount = 9999999 } },
+
+```
+
 ## coc plugin 설치
 
 * coc : code completion plugin.
