@@ -60,6 +60,8 @@ https://github.com/neoclide/coc.nvim/wiki/Language-servers
 
 ```
 call plug#begin('~/.vim/plugged')
+Plug 'nvim-lualine/lualine.nvim'
+Plug 'nvim-tree/nvim-web-devicons'
 Plug 'morhetz/gruvbox'
 Plug 'tpope/vim-fugitive'
 Plug 'neoclide/coc.nvim', {'branch': 'release'}
@@ -68,6 +70,16 @@ call plug#end()
 "set runtimepath^=~/.vim runtimepath+=~/.vim/after
 "let &packpath = &runtimepath
 "source ~/.vimrc
+
+
+lua << END
+require('lualine').setup {
+    options = { theme = 'wombat' },
+    sections = {
+        lualine_a = {'mode', { 'searchcount', maxcount = 9999999 } },
+    }
+}
+END
 
 
 set nu
@@ -148,3 +160,5 @@ nmap <silent> ]g <Plug>(coc-diagnostic-next)
 
 
 ```
+
+[init.txt](https://github.com/user-attachments/files/19536718/init.txt)
