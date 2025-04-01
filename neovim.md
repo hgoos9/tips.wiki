@@ -39,7 +39,22 @@ lualine_a = {'mode', { 'searchcount', maxcount = 9999999 } },
 
 ```
 
+## treesitter plugin 설치
+
+* https://github.com/nvim-treesitter/nvim-treesitter?tab=readme-ov-file#installation
+
+### language parser 설치.
+* https://github.com/nvim-treesitter/nvim-treesitter?tab=readme-ov-file#language-parsers
+
+* https://github.com/nvim-treesitter/nvim-treesitter?tab=readme-ov-file#supported-languages
+```
+:TSInstall <language_to_install>
+```
+
+
 ## coc plugin 설치
+[init.vim.txt](https://github.com/user-attachments/files/19550528/init.vim.txt)
+
 
 * coc : code completion plugin.
 
@@ -80,6 +95,7 @@ https://github.com/neoclide/coc.nvim/wiki/Language-servers
 
 ```
 call plug#begin('~/.vim/plugged')
+Plug 'nvim-treesitter/nvim-treesitter', {'do': ':TSUpdate'}
 Plug 'nvim-lualine/lualine.nvim'
 Plug 'nvim-tree/nvim-web-devicons'
 Plug 'morhetz/gruvbox'
