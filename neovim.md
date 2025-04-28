@@ -5,7 +5,7 @@ https://velog.io/@mythos/Linux-neovim-%EC%84%A4%EC%A0%95-CoC-Vim-Plug-treesitter
 
 https://github.com/neovim/neovim/blob/master/INSTALL.md
 
-* nvim 파일을 PATH에 설정.
+* nvim binary파일을 PATH에 설정.
 * nvim을 alias로 vim 으로 설정.
 
 
