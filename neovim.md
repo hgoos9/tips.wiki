@@ -79,6 +79,43 @@ https://github.com/neoclide/coc.nvim/wiki/Language-servers
 
 ```
 
+#### example for c lang
+
+* You have to install coc extensions or configure language servers for LSP support.
+
+```
+:CocInstall coc-clangd
+
+```
+
+* ubuntu 에서 clangd 가 설치되어 있어야 함.
+
+```
+sudo apt install clangd
+```
+
+##### coc-clangd 사용시 특정 경로의 *.h, *.c 파일 추가 방법
+
+* 프로젝트 루트(예: Git 루트)에 .clangd 파일을 만들어서 설정
+
+```
+CompileFlags:
+  Add: [
+    "-I/path/to/your/include",
+    "-Ianother/custom/include"
+  ]
+```
+* 파일 경로 예시
+
+```
+/your-project/
+  .clangd
+  src/
+  include/
+```
+
+
+
 #### nvim 상태 체크
 
 ```
