@@ -208,8 +208,13 @@ inoremap <silent><expr> <CR> pumvisible() ? coc#_select_confirm() : "\<CR>"
 inoremap <silent><expr> <Tab> pumvisible() ? "\<C-n>" : "\<Tab>"
 inoremap <silent><expr> <S-Tab> pumvisible() ? "\<C-p>" : "\<S-Tab>"
 
-" split and go definition
-nnoremap <silent> ,st :split<CR>:lua vim.lsp.buf.definition()<CR>
+
+" go to definition in horizontal split
+nnoremap <silent> ,st :sp<CR>:call CocActionAsync('jumpDefinition')<CR>
+
+" go to definition in vertical split
+nnoremap <silent> ,vt :vsp<CR>:call CocActionAsync('jumpDefinition')<CR>
+
 
 " 정의로 이동 (gd)
 nmap <silent> gd <Plug>(coc-definition)
@@ -236,5 +241,10 @@ nmap <silent> ]g <Plug>(coc-diagnostic-next)
 
 
 ```
+
+#### coc 유용한 단축키
+
+* 함수이름위에서 대문자(K) 누르면 함수parameter에 대한 설명이 Popup됨.
+
 
 [init.vim.txt](https://github.com/user-attachments/files/19536731/init.vim.txt)
