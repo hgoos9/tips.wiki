@@ -244,7 +244,7 @@ nmap <silent> ]g <Plug>(coc-diagnostic-next)
 
 #### coc 유용한 단축키
 
-* 함수이름위에서 대문자(K) 누르면 함수parameter에 대한 설명이 Popup됨.
+* 함수이름위에서 대문자(K) 누르면 함수parameter 및 return값에 대한 설명이 Popup됨.
 
 
 [init.vim.txt](https://github.com/user-attachments/files/19536731/init.vim.txt)
