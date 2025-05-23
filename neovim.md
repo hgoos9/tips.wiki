@@ -209,7 +209,7 @@ inoremap <silent><expr> <Tab> pumvisible() ? "\<C-n>" : "\<Tab>"
 inoremap <silent><expr> <S-Tab> pumvisible() ? "\<C-p>" : "\<S-Tab>"
 
 " split and go definition
-nnoremap <silent> ,tj :split<CR>:lua vim.lsp.buf.definition()<CR>
+nnoremap <silent> ,st :split<CR>:lua vim.lsp.buf.definition()<CR>
 
 " 정의로 이동 (gd)
 nmap <silent> gd <Plug>(coc-definition)
