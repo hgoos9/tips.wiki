@@ -18,7 +18,7 @@
 
 ### gphoto-uploader-cli auth
 
-* google OAuth 화면 접속해서, access_token 을 local에 저장.
+* 실행하면 나오는 주소로, google OAuth 화면 접속해서, access_token 을 local에 저장.
 * access_token 값에 대한 password 설정.
 
 ### gphoto-uploader-cli push
