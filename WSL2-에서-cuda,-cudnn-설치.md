@@ -77,6 +77,22 @@ netsh interface portproxy show all
 netsh interface portproxy del v4tov4 listenport=22 listenaddress=0.0.0.0
 ```
 
+### 참고 : host 리부팅시 WSL2 자동실행.
+
+* 작업스케줄러에 22번 port forwarding 설정 추가.
+  * 작업스케줄러에서 보안옵션에 '사용자의 로그온 여부에 관계없이 실행'/'가장 높은 수준의 권한으로 실행'에 체크, 트리거에 '시작할때' 로 선택.
+  * 동작에서는 '프로그램/스크립트'에 'C:\Windows\System32\cmd.exe'를 '인수 추가'에 '/c "C:\Scripts\wsl-ssh-portproxy.cmd"'를 넣었음.
+  * wsl-ssh-portproxy.cmd 파일은 위의 fortforward 명령어. 
+
+* 작업스케줄러에 wsl 실생 설정 추가.
+
+  * wsl자동실행을 위해서는 작업스케줄러에서 보안옵션에 '사용자가 로그온할때만 실행' 과 트리거에 '로그온할때' 로 해야함. 다른 시작조건에서는wsl 작동되지 않았음.
+  * 동작에서는 '프로그램/스크립트'에 'C:\Windows\System32\wsl.exe' 를 '인수 추가'에 '-d Ubuntu-22.04 -u hgoos'를 넣었음.  
+
+* 그래서, 컴퓨터 리부팅시 wsl자동 시작하게 하려면, 리부팅시 자동로그인 되게 해야함.
+  * netplwiz 에서 '사용자 이름과 암호를 입력해야 이 컴퓨터를 사용할수 있음' 체크 제거.
+
+
 ## nvidia 드라이버 설치
  
 
