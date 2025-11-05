@@ -90,7 +90,7 @@ netsh interface portproxy del v4tov4 listenport=22 listenaddress=0.0.0.0
   * 동작에서는 '프로그램/스크립트'에 'C:\Windows\System32\wsl.exe'를, '인수 추가'에 '-d Ubuntu-22.04 -u hgoos'를 넣었음.  
 
 * 그래서, 컴퓨터 리부팅시 wsl자동 시작하게 하려면, 리부팅시 자동로그인 되게 해야함.
-  * netplwiz 에서 '사용자 이름과 암호를 입력해야 이 컴퓨터를 사용할수 있음' 체크 제거.
+  * netplwiz 에서 '사용자 이름과 암호를 입력해야 이 컴퓨터를 사용할수 있음' 체크 제거하여, 리부팅시 자동으로 로그온되고, 로그온되었으니 자동으로 wsl 실행됨.
 
 
 ## nvidia 드라이버 설치
