@@ -82,7 +82,7 @@ netsh interface portproxy del v4tov4 listenport=22 listenaddress=0.0.0.0
 * 작업스케줄러에 22번 port forwarding 설정 추가.
   * 작업스케줄러에서 보안옵션에 '사용자의 로그온 여부에 관계없이 실행'/'가장 높은 수준의 권한으로 실행'에 체크, 트리거에 '시작할때' 로 선택.
   * 동작에서는 '프로그램/스크립트'에 'C:\Windows\System32\cmd.exe'를, '인수 추가'에 '/c "C:\Scripts\wsl-ssh-portproxy.cmd"'를 넣었음.
-  * wsl-ssh-portproxy.cmd 파일에는 위의 fortforward 명령어가 들어 있음.
+  * wsl-ssh-portproxy.cmd 파일에는 위의 port-forward 명령어가 들어 있음.
 
 * 작업스케줄러에 wsl 실생 설정 추가.
 
