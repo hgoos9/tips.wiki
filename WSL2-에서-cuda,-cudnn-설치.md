@@ -77,7 +77,7 @@ netsh interface portproxy show all
 netsh interface portproxy del v4tov4 listenport=22 listenaddress=0.0.0.0
 ```
 
-### 참고 : host 리부팅시 WSL2 자동실행.
+### 참고 : host윈도우 리부팅시 WSL2 자동실행.
 
 * 작업스케줄러에 22번 port forwarding 설정 추가.
   * 작업스케줄러에서 보안옵션에 '사용자의 로그온 여부에 관계없이 실행'/'가장 높은 수준의 권한으로 실행'에 체크, 트리거에 '시작할때' 로 선택.
