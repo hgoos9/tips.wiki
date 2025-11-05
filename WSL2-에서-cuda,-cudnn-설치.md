@@ -84,7 +84,7 @@ netsh interface portproxy del v4tov4 listenport=22 listenaddress=0.0.0.0
   * 동작에서는 '프로그램/스크립트'에 'C:\Windows\System32\cmd.exe'를, '인수 추가'에 '/c "C:\Scripts\wsl-ssh-portproxy.cmd"'를 넣었음.
   * wsl-ssh-portproxy.cmd 파일에는 위의 port-forward 명령어가 들어 있음.
 
-* 작업스케줄러에 wsl 실생 설정 추가.
+* 작업스케줄러에 wsl 실행 설정 추가.
 
   * wsl자동실행을 위해서는 작업스케줄러에서 보안옵션에 '사용자가 로그온할때만 실행'과 트리거에 '로그온할때' 로 해야함. 다른 시작조건에서는wsl 작동되지 않았음.
   * 동작에서는 '프로그램/스크립트'에 'C:\Windows\System32\wsl.exe'를, '인수 추가'에 '-d Ubuntu-22.04 -u hgoos'를 넣었음.  
